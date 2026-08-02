@@ -9,6 +9,7 @@ bazel_dep(name = "rules_python", version = "1.7.0")
 bazel_dep(name = "platforms", version = "1.0.0")
 bazel_dep(name = "abseil-cpp", version = "20250814.1")
 bazel_dep(name = "highway", version = "1.2.0")
+bazel_dep(name = "icu", version = "78.2.bcr.2")
 
 pip = use_extension("@rules_python//python/extensions:pip.bzl", "pip")
 pip.parse(

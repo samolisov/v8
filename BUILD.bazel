@@ -4685,7 +4685,9 @@ v8_library(
     copts = ["-Wno-implicit-fallthrough"],
     icu_deps = [
         ":icu/generated_torque_definitions_headers",
-        "//external:icu",
+        "@icu//icu4c/source/stubdata:stubdata",
+        "@icu//icu4c/source/common:platform",
+        "@icu//icu4c/source/i18n:collation",
     ],
     icu_srcs = [
         ":generated_regexp_special_case",
@@ -4807,7 +4809,9 @@ v8_binary(
     ],
     deps = [
         ":v8_libbase",
-        "//external:icu",
+        "@icu//icu4c/source/stubdata:stubdata",
+        "@icu//icu4c/source/common:platform",
+        "@icu//icu4c/source/i18n:collation",
     ],
 )
 
